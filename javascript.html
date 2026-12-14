@@ -1,0 +1,92 @@
+ <html>
+<head>
+    <title>Login Page</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .login {
+            background-color: white;
+            width: 300px;
+            padding: 30px;
+            margin: 100px auto;
+            border-radius: 10px;
+            
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        
+
+        #message {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login">
+
+        <h2>Login Page</h2>
+
+        <input type="text" id="username"
+        placeholder="Enter Username">
+
+        <br>
+
+        <input type="password" id="password"
+        placeholder="Enter Password">
+
+        <br><br>
+
+        <button onclick="login()">Login</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script>
+        function login()
+        {
+            var username = document.getElementById("username").value;
+            var password = document.getElementById("password").value;
+
+            if(username == "admin" && password == "1234")
+            {
+                document.getElementById("message").innerHTML = "Login Successful";
+                document.getElementById("message").style.color = "green";
+            }
+            else
+            {
+                document.getElementById("message").innerHTML = "Invalid Username or Password";
+                document.getElementById("message").style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+</html>
