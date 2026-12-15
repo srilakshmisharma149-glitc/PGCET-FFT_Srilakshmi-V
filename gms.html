@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marks Grading System</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        .container {
+            background-color: white;
+            width: 350px;
+            margin: 100px auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        input {
+            padding: 10px;
+            width: 80%;
+            margin: 15px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        #result {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Marks Grading System</h1>
+
+        <input type="number" id="marks" placeholder="Enter your marks">
+
+        <br>
+
+        <button onclick="calculateGrade()">Check Grade</button>
+
+        <h3 id="result"></h3>
+    </div>
+
+    <script>
+        function calculateGrade() {
+
+            let marks = document.getElementById("marks").value;
+            let result = document.getElementById("result");
+
+            if (marks === "" || marks < 0 || marks > 100) {
+                result.innerHTML = "Enter valid marks!";
+            }
+            else if (marks >= 90) {
+                result.innerHTML = "Grade A+";
+            }
+            else if (marks >= 80) {
+                result.innerHTML = "Grade A";
+            }
+            else if (marks >= 70) {
+                result.innerHTML = "Grade B";
+            }
+            else if (marks >= 60) {
+                result.innerHTML = "Grade C";
+            }
+            else if (marks >= 50) {
+                result.innerHTML = "Grade D";
+            }
+            else if (marks >= 35) {
+                result.innerHTML = "Grade E";
+            }
+            else {
+                result.innerHTML = "Fail";
+            }
+        }
+    </script>
+
+</body>
+</html>
